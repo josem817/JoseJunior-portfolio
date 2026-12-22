@@ -1,5 +1,5 @@
 /* =========================
-   GLOBAL / RESET....
+   GLOBAL / RESET
 ========================= */
 * {
   box-sizing: border-box;
@@ -130,6 +130,33 @@ body {
 .reflection p {
   font-size: 0.95em;
   color: #dddddd;
+}
+
+.reflection h3 a {
+  color: #aaaaff;
+  text-decoration: none;
+}
+
+.reflection h3 a:hover {
+  text-decoration: underline;
+}
+
+.project-btn {
+  display: inline-block;
+  margin-top: 0.75em;
+  padding: 0.6em 1.2em;
+  background-color: #aaaaff;
+  color: #021140;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9em;
+  border-radius: 6px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.project-btn:hover {
+  background-color: #ccccff;
+  transform: scale(1.05);
 }
 
 /* =========================
