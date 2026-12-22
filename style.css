@@ -132,21 +132,14 @@ body {
   color: #dddddd;
 }
 
-.reflection h3 a {
-  color: #aaaaff;
-  text-decoration: none;
-}
-
-.reflection h3 a:hover {
-  text-decoration: underline;
-}
-
-.project-btn {
+.project-btn,
+.project-btn:visited {
   display: inline-block;
   margin-top: 0.75em;
   padding: 0.6em 1.2em;
-  background-color: #aaaaff;
-  color: #021140;
+  background-color: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
   text-decoration: none;
   font-weight: bold;
   font-size: 0.9em;
@@ -155,7 +148,8 @@ body {
 }
 
 .project-btn:hover {
-  background-color: #ccccff;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
   transform: scale(1.05);
 }
 
